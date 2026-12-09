@@ -28,7 +28,7 @@ module.exports = function (grunt) {
 		}
 	}
 
-	const sass = require('node-sass');
+	const sass = require('sass');
 	grunt.initConfig({
 		includereplace: {
 			your_target: {
@@ -109,7 +109,10 @@ module.exports = function (grunt) {
 			options: {
 				implementation: sass,
 				sourceMap: true,
-				quiet: true // stop depreciation errors
+				// Dart Sass 1.x still supports the old @import and global
+				// built-ins (darken, lighten, map-get) but warns about them.
+				silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'slash-div'],
+				quietDeps: true
 			},
 			dist: {
 				files: {
