@@ -24,6 +24,9 @@
     "sass": "^1.109.0",
     "stylelint": "^4.4.0"
   },
+  "resolutions": {
+    "cross-spawn": "^6.0.8"
+  },
   "scripts": {
     "build": "grunt",
     "watch": "grunt watch",
