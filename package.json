@@ -27,6 +27,7 @@
   "resolutions": {
     "cross-spawn": "^6.0.8",
     "decompress": "npm:@xhmikosr/decompress@10.2.2",
+    "domutils": "^4.1.0",
     "http-cache-semantics": "^4.3.0"
   },
   "scripts": {
